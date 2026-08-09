@@ -86,12 +86,12 @@ raw input -> validation -> normalized state -> business rules -> API -> interfac
                          +-> audit trail      +-> bounded AI workflow
 ```
 
-- explicit data models, relationships, statuses, and transitions
-- deterministic processing where deterministic behavior matters
-- validation, deduplication, idempotency, and preserved decision reasons
-- REST APIs, webhooks, external integrations, and workflow automation
-- typed AI/LLM outputs with validation, error handling, and manual-control boundaries
-- reproducible environments, migrations, automated tests, and CI
+- deterministic processing and stable ordering where repeatability matters
+- preserved raw inputs and decision evidence alongside normalized state
+- validation before mutation, with ambiguous or conflicting inputs routed to review or failure states
+- idempotent, retry-safe writes and deduplication of reusable content
+- bounded AI through typed outputs, validation, fallbacks, and manual-control boundaries
+- migrations, automated tests, clean verification runs, and CI
 
 ## Core stack
 
