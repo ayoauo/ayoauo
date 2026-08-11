@@ -121,6 +121,10 @@ raw input -> validation -> normalized state -> business rules -> API -> interfac
     <td>React · TypeScript · JavaScript · HTML · CSS</td>
   </tr>
   <tr>
+    <td><strong>Quality</strong></td>
+    <td>pytest · integration testing · Ruff · GitHub Actions · CI</td>
+  </tr>
+  <tr>
     <td><strong>Infrastructure</strong></td>
     <td>Docker · Docker Compose · Nginx · Linux · Git/GitHub</td>
   </tr>
